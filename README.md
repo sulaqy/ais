@@ -22,6 +22,14 @@ It aggregates English AI industry news, AI tool updates, vibe coding content, an
 - Twice-daily cron schedule: 00:00 and 08:00 UTC, which maps to 08:00 and 16:00 in Asia/Shanghai
 - Supabase schema in `supabase/migrations`
 
+## Repository
+
+GitHub:
+
+```text
+https://github.com/sulaqy/ais
+```
+
 ## Local Setup
 
 ```bash
@@ -51,6 +59,10 @@ Apply the migration in `supabase/migrations/0001_initial_schema.sql` to create:
 - `fetch_logs`
 
 The public site reads only `published` articles. The cron endpoint uses `SUPABASE_SERVICE_ROLE_KEY` on the server to insert fetched articles.
+
+## Deployment
+
+See `docs/deployment.md` for the Supabase, DeepSeek, and Vercel deployment checklist.
 
 ## Cron
 
